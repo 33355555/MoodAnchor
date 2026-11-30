@@ -26,3 +26,7 @@ python firmware/maplepilot/code/run_wearable_tests.py
 ```
 
 [算法与固定向量](algorithm/README.md) · [固件架构与协议历史](docs/固件双中断改造.md) · [皮电电阻标定记录](docs/gsr_calibration_20261130.json)
+
+## 腕带硬件设计
+
+[硬件目录](hardware/)包含 KiCad 接线原理图、A3 UART1 转接板 PCB 与 Gerber 制造文件，以及腕带外壳的 OpenSCAD 源文件和 STL 打印件。各外壳版本见[硬件说明](hardware/README.md)。
