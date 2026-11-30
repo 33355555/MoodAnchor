@@ -1,0 +1,35 @@
+{
+  "feedback_limit": 6,
+  "threshold": 0.25,
+  "correction_cap": 0.03,
+  "trigger_sha256": "b901e383ca0e64f82f5d555dd3058b8345c8ea9e0afa22e75aa87b771a2e08b1",
+  "host_and_arm": {
+    "windows": 541,
+    "board_vectors": 16,
+    "people": 16,
+    "max_score_error": 5.960464477539062e-07,
+    "max_context_error": 5.5730342864990234e-06,
+    "max_offset_error": 1.067504879159742e-06,
+    "decision_agreement": 1.0,
+    "trigger_and_feedback_replay": "Exact trigger and accepted feedback timestamps, matching final confusion counts for all 16.",
+    "entry": "0x8022c29",
+    "load_address": "0x08020100",
+    "result_address": "0x08020000",
+    "stack_top": "0x0807e000",
+    "work_ram": 6912,
+    "bytes": 142096,
+    "compiler": "0.16.0"
+  },
+  "files": {
+    "wa_weights.h": "d77dcedb7d6bc30da6a2230b1345b826b79a0222d8a423f0facac5e59f6c8ad4",
+    "wa_vectors.h": "67e7fc85153d6513b01fd8d9adec553655a0f515e19ed0c33c784b321ae03a92",
+    "wa_board_replay.elf": "8e3e12c6ee421be889aeb80b66ac020aa5c39b4478608ec029b8dc95382e0a61",
+    "wa_board_replay.bin": "7c6f5c6d15e3b9f1f666b7f90bb30f9b78ae1bfd7d064776206d951df9ab3bf9"
+  },
+  "sources": {
+    "wa_deploy.c": "125450542c1f4db07aacea3eef588997299b50c8e22c6c3cedb8c47b4e4cafa7",
+    "wa_deploy.h": "9c0aae6b29e0fe4d2e44d3c153bc1bbccad9a3e362297396d8915ad1f49d11af",
+    "wa_board_replay.c": "dee3ffa06329e0c39324035ff11a6ec1494f0bfe94af3cca5a1356b2a47d652c",
+    "wa_board_replay.ld": "b6d56390398a72d220a59482dc0af5cde8cc7204cfebc1358f3fbdc0d3a47419"
+  }
+}

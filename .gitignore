@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+/firmware/libraries
+/firmware/maplepilot/iar/Debug_m4/
+/firmware/maplepilot/iar/Release_m4/
+/firmware/maplepilot/iar/settings/
+/firmware/maplepilot/iar/project_config/settings/
+*.log

@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "scope": "Replacement GSR module, with its current potentiometer and supply settings",
+  "source": "CRC-checked BLE sensor frames with GSR valid flag",
+  "observations": [
+    {"condition": "open", "ohms": null, "conductance_uS": 0, "samples": 321, "min_adc": 2565, "median_adc": 2567, "max_adc": 2570, "mad_adc": 1, "role": "fit"},
+    {"condition": "measured resistor", "ohms": 517000, "conductance_uS": 1.9342359768, "samples": 321, "min_adc": 1462, "median_adc": 1465, "max_adc": 1469, "mad_adc": 1, "role": "fit"},
+    {"condition": "517 kOhm measured plus 50 kOhm nominal in series", "ohms": 567000, "conductance_uS": 1.7636684303, "samples": 320, "min_adc": 1524, "median_adc": 1541, "max_adc": 1552, "mad_adc": 4, "role": "holdout"},
+    {"condition": "nominal resistor", "ohms": 50000, "conductance_uS": 20, "samples": 320, "min_adc": 0, "median_adc": 1, "max_adc": 4, "mad_adc": 1, "role": "saturated_excluded"}
+  ],
+  "conversion": {
+    "model": "conductance_uS = gain_uS * (open_adc - adc) / (adc + shape_offset_adc)",
+    "open_adc": 2567,
+    "shape_offset_adc": 2048,
+    "gain_uS": 6.1660353779,
+    "supported_adc_median_range": [1465, 2567],
+    "supported_estimate_uS_range": [0, 1.9342359768],
+    "holdout_predicted_adc": 1540.56446,
+    "holdout_estimated_uS": 1.7627061292,
+    "notes": "Uses the functional shape of the Seeed example rescaled to 12-bit counts and an empirical gain. The nominal 50 kOhm term limits the precision of the holdout comparison. Only the documented range is supported; open is a calibration reference and is not a valid on-skin reading."
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "removed_flight_files": [
+    {
+      "path": "fc_driver\\control\\adc_button.c",
+      "sha256": "55628ae8cdc80da2ce147fa7d857ee8d8b65db68b42e13271c7610223d74a1c5"
+    },
+    {
+      "path": "fc_driver\\control\\adc_button.h",
+      "sha256": "47fa6820e958936def0fbabac6e66b0d60cc1e611af1ef8a37982f31b3c5dfe6"
+    },
+    {
+      "path": "fc_driver\\control\\altitude_ctrl.c",
+      "sha256": "f72167f7d3080ac4d66c346d7e8e4a779071bc7986f562cf86676167cd146319"
+    },
+    {
+      "path": "fc_driver\\control\\altitude_ctrl.h",
+      "sha256": "518edd8c763400afb9b931531df6850639bb8813517538fd45fbf6fb09c87253"
+    },
+    {
+      "path": "fc_driver\\control\\attitude_ctrl.c",
+      "sha256": "7024dcc45040b8f818a1654daff6438b306d7f6818fb4dc416ca4b6f1087562d"
+    },
+    {
+      "path": "fc_driver\\control\\attitude_ctrl.h",
+      "sha256": "85877b2329097b026db4e8ef4ecabf0c9a16e585e6e85a096743f5ccad8ea115"
+    },
+    {
+      "path": "fc_driver\\control\\calibration.c",
+      "sha256": "78a6efe7c733ca09779885f405c40f8789ff61c4368dda000a6c3930c9d51af2"
+    },
+    {
+      "path": "fc_driver\\control\\calibration.h",
+      "sha256": "f05bb9197487e102bc8062b8a9058da7a09057c4208c550a3924030e2189d49e"
+    },
+    {
+      "path": "fc_driver\\control\\control_output_mix.c",
+      "sha256": "8ed813dd6947daef33e917d92faf8de78cb556dab03df903ecd3fff7321a15b5"
+    },
+    {
+      "path": "fc_driver\\control\\control_output_mix.h",
+      "sha256": "f2648b6157b6a07b2b1d8c19db6b48ba3b3be4746a754ae1001cc273c89ab16a"
+    },
+    {
+      "path": "fc_driver\\control\\flymaple_ctrl.c",
+      "sha256": "845be379e7a7f3ddb4d0db017cdc40b2c1cd9b14f851fb67cfb89d68508638a8"
+    },
+    {
+      "path": "fc_driver\\control\\flymaple_ctrl.h",
+      "sha256": "42c1dfe680ac825820d7b6be84d81ed1f4dd4041467edda711bd1d83324f4355"
+    },
+    {
+      "path": "fc_driver\\control\\flymaple_sdk.c",
+      "sha256": "2019780fcf72569658c9da16130e6b28dd424a9c418f12708dae850975a24385"
+    },
+    {
+      "path": "fc_driver\\control\\flymaple_sdk.h",
+      "sha256": "aa97f352958f9b4ba999a4c9b81236431541d68085607ad6c6d07ffb67c47f35"
+    },
+    {
+      "path": "fc_driver\\control\\land_ctrl.c",
+      "sha256": "ae338f56ae354276094429745dbaea935940d0be1b6ca203158e136c2401c844"
+    },
+    {
+      "path": "fc_driver\\control\\land_ctrl.h",
+      "sha256": "28f0da220c0dad908cf966ade13c0817d050e0c9affa80d28ed96f6430fd0b43"
+    },
+    {
+      "path": "fc_driver\\control\\main.h",
+      "sha256": "78bdc7bf95e13e9b5131b883f9668b8c96a3e06bb7a86d7d13f06537e6a2615b"
+    },
+    {
+      "path": "fc_driver\\control\\maple_config.h",
+      "sha256": "bca69c4469a2ee1cd77cccecf43ea234db7fbad369214a182433427112bb0a5e"
+    },
+    {
+      "path": "fc_driver\\control\\nclink.c",
+      "sha256": "e5adf4ee75d79fb65fba373340133d03b30749c1994bc1c1e49e5ea477cc0636"
+    },
+    {
+      "path": "fc_driver\\control\\nclink.h",
+      "sha256": "7e986c7b512181839f2966842719409af1921770f37a0f6033329093f3b45f8a"
+    },
+    {
+      "path": "fc_driver\\control\\oled_display.c",
+      "sha256": "a972fdd68ed117f4be303548e3c53b6171ddbdb97338438618f4f859ce2238a6"
+    },
+    {
+      "path": "fc_driver\\control\\oled_display.h",
+      "sha256": "69d4d6002f0ac9ef67d5217172a138443793cce0bd691154ea8e5bbc94132ad6"
+    },
+    {
+      "path": "fc_driver\\control\\parameter_server.c",
+      "sha256": "5d2a579666779a763420b2b3b4f1b26672090589b08124b2f327077e09ee1513"
+    },
+    {
+      "path": "fc_driver\\control\\parameter_server.h",
+      "sha256": "3d8d65a3e4a3771fda8ebcd9bbb732ce87c771ebfde4a9bd90f5b69c05bb2700"
+    },
+    {
+      "path": "fc_driver\\control\\position_ctrl.c",
+      "sha256": "ed5c07e3c96ccce9a11ec16781a8fcb2062860fc2a81b0f703f62739474ffca6"
+    },
+    {
+      "path": "fc_driver\\control\\position_ctrl.h",
+      "sha256": "d6e94ced6bc1fee8d5758273c2044821154e131a4d8456f782d3a2981c607425"
+    },
+    {
+      "path": "fc_driver\\control\\rc.c",
+      "sha256": "3d4ff482020bc5473a875e155ab2eaa28f5a45ca391187ffb3e5c5ce6e39767f"
+    },
+    {
+      "path": "fc_driver\\control\\rc.h",
+      "sha256": "d9648908c6de340e4a26fec8d783e192095443b1d64ea39f5a1935b23bfb0c04"
+    },
+    {
+      "path": "fc_driver\\control\\reserved_serialport.c",
+      "sha256": "26d927c9ea7012e655139d4d2065bbf114e2db4c8eb10780891dfa8778c60136"
+    },
+    {
+      "path": "fc_driver\\control\\reserved_serialport.h",
+      "sha256": "13637e56dee87e52695724fd2d3263838c46afbf362e642dde1a2270e0955745"
+    },
+    {
+      "path": "fc_driver\\control\\routines.c",
+      "sha256": "54204cebd2537a8550996878507478f06c276bad5ceac0139c6e6e2c09f057c2"
+    },
+    {
+      "path": "fc_driver\\control\\routines.h",
+      "sha256": "0841c901cfe465d91f5e6c5de8bb154873fcd93498a50aa13b2155c1c705716a"
+    },
+    {
+      "path": "fc_driver\\sdk\\Developer_Mode.c",
+      "sha256": "8638dfeef106da53e1fe3a734c4e198c7c7846c259fc053d0ac66b714ae54fb1"
+    },
+    {
+      "path": "fc_driver\\sdk\\Developer_Mode.h",
+      "sha256": "1ca3873365818f20a1cc1c80eb3009388b670fae20ecbfc471382c08d8118286"
+    },
+    {
+      "path": "fc_driver\\sdk\\offboard.c",
+      "sha256": "757c3e95f84cc897800d113e9653737e4d095284422296b7ad4710a005fceb35"
+    },
+    {
+      "path": "fc_driver\\sdk\\offboard.h",
+      "sha256": "87ebeab2305ff2c348d52ab075e040e402fbd5df8d8fa85218b20d40332c45f5"
+    },
+    {
+      "path": "fc_driver\\sdk\\Subtask_Demo.c",
+      "sha256": "12391a71d26cd96432883d627e612ad12f1d015b4205e491504d1bf4374997ea"
+    },
+    {
+      "path": "fc_driver\\sdk\\Subtask_Demo.h",
+      "sha256": "cf6fd041d79a58c0573b43e13c59061d7e2f18303cf5d991c06690ea8640daae"
+    },
+    {
+      "path": "fc_driver\\algorithm\\gps_ekf.c",
+      "sha256": "a90af64beb865235f0f60c14bfd70cb23a2ff5e4e61a0a96a91cdaba6ad6e5b1"
+    },
+    {
+      "path": "fc_driver\\algorithm\\gps_ekf.h",
+      "sha256": "65e1c2eac99ffc8910a6a4ed157bca10058720ff353c94e1160c63690c05ecd8"
+    },
+    {
+      "path": "fc_driver\\algorithm\\maple_ahrs.c",
+      "sha256": "4d26a8cafe903b778d0d6bc2ec83dd2436fadfaabc99e55f4194f8d008732d40"
+    },
+    {
+      "path": "fc_driver\\algorithm\\maple_ahrs.h",
+      "sha256": "b125197d6600581c75ad5fea4cac0fd32319aea00f5abcc082b06f4fff62a8ae"
+    },
+    {
+      "path": "fc_driver\\algorithm\\pid.c",
+      "sha256": "232e8a3d0f1e0604503bddc4bceea22cc703567e4ffeb0abc263282d83295fd5"
+    },
+    {
+      "path": "fc_driver\\algorithm\\pid.h",
+      "sha256": "e678b743209f5eedc620beed03975eea63529103092f7ce7905b3fbf13fc0dc3"
+    },
+    {
+      "path": "fc_driver\\algorithm\\sensor.c",
+      "sha256": "7f45c18255556adfcccb0c84b84b717985799978a21fe2ea2fb5042ed4fe0ed2"
+    },
+    {
+      "path": "fc_driver\\algorithm\\sensor.h",
+      "sha256": "de5a189b3017891b148b5e4abbba552c4fc39ba71b680ad1bf4fd6ac588f44ca"
+    },
+    {
+      "path": "fc_driver\\algorithm\\sins.c",
+      "sha256": "ca8d124208d22ccfb568c5de28badf0f3c4270c0bee86158664c3fe31ed35182"
+    },
+    {
+      "path": "fc_driver\\algorithm\\sins.h",
+      "sha256": "1abfbbd991d1c1ed400891267c3e96a14c1b27afbcaacb4f420b25b3ab29ceb2"
+    }
+  ],
+  "unchanged_ppg_sha256": "157982805ca081208520296a554417dc94f1898b5a5145044abaaa9f427a985f",
+  "prebuilt_sha256": {
+    "maplepilot.hex": "582ba2b78816b12ed9364eaf0669bd53196fd572d653b57f6e44d95a05693a58",
+    "maplepilot.out": "0b4d899b40ba6493274262b922004238478f19731b91c404044ab7fa7f23f17b"
+  }
+}
