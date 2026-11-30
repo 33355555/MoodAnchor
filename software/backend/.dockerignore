@@ -1,0 +1,5 @@
+data/
+cloud-data/
+secrets/
+.env
+__pycache__/

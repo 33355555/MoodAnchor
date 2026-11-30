@@ -1,0 +1,10 @@
+{$DOMAIN} {
+    request_body {
+        max_size 32KB
+    }
+    reverse_proxy backend:6006 {
+        transport http {
+            response_header_timeout 120s
+        }
+    }
+}

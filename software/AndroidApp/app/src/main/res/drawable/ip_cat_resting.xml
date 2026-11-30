@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:drawable="@drawable/moodanchor_logo"/>
+<item android:width="14dp" android:height="14dp" android:gravity="bottom|right"><shape android:shape="oval"><solid android:color="#BDC7DF"/><stroke android:width="2dp" android:color="#FFFFFF"/></shape></item>
+</layer-list>
