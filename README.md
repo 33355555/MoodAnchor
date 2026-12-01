@@ -30,3 +30,8 @@ python firmware/maplepilot/code/run_wearable_tests.py
 ## 腕带硬件设计
 
 [硬件目录](hardware/)包含 KiCad 接线原理图、A3 UART1 转接板 PCB 与 Gerber 制造文件，以及腕带外壳的 OpenSCAD 源文件和 STL 打印件。各外壳版本见[硬件说明](hardware/README.md)。
+
+
+## Android 软件模块
+
+Android App 与 Python 本地后端位于 [software](software/README.md)，包含构建、配置及当前验证边界说明。

@@ -1,0 +1,26 @@
+services:
+  backend:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      MOODANCHOR_ACCOUNTS_FILE: /run/secrets/accounts.json
+      MOODANCHOR_DB: /data/moodanchor.sqlite3
+    volumes:
+      - ./cloud-data:/data
+      - ./secrets/accounts.json:/run/secrets/accounts.json:ro
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+volumes:
+  caddy_data:
+  caddy_config:
